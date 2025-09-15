@@ -1,0 +1,265 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@400;500&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: hsl(0 0% 98%);
+  --foreground: hsl(210 11% 13%);
+  --card: hsl(0 0% 100%);
+  --card-foreground: hsl(210 11% 13%);
+  --popover: hsl(0 0% 100%);
+  --popover-foreground: hsl(210 11% 13%);
+  --primary: hsl(207 90% 42%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(142 69% 40%);
+  --secondary-foreground: hsl(0 0% 100%);
+  --muted: hsl(210 40% 96%);
+  --muted-foreground: hsl(215.4 16.3% 56.9%);
+  --accent: hsl(210 40% 92%);
+  --accent-foreground: hsl(210 11% 13%);
+  --destructive: hsl(4 90% 50%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --success: hsl(142 69% 40%);
+  --success-foreground: hsl(0 0% 100%);
+  --warning: hsl(36 100% 48%);
+  --warning-foreground: hsl(0 0% 100%);
+  --border: hsl(214.3 31.8% 91.4%);
+  --input: hsl(214.3 31.8% 91.4%);
+  --ring: hsl(207 90% 42%);
+  --chart-1: hsl(207 90% 42%);
+  --chart-2: hsl(142 69% 40%);
+  --chart-3: hsl(36 100% 48%);
+  --chart-4: hsl(147.1429 78.5047% 41.9608%);
+  --chart-5: hsl(341.4894 75.2000% 50.9804%);
+  --sidebar: hsl(0 0% 100%);
+  --sidebar-foreground: hsl(210 11% 13%);
+  --sidebar-primary: hsl(207 90% 42%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(210 40% 92%);
+  --sidebar-accent-foreground: hsl(207 90% 42%);
+  --sidebar-border: hsl(214.3 31.8% 91.4%);
+  --sidebar-ring: hsl(207 90% 42%);
+  --font-sans: "Roboto", sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: "Roboto Mono", monospace;
+  --radius: 8px;
+  --shadow-2xs: 0px 1px 2px 0px hsla(207, 90%, 42%, 0.05);
+  --shadow-xs: 0px 1px 2px 0px hsla(207, 90%, 42%, 0.05);
+  --shadow-sm: 0px 1px 3px 0px hsla(207, 90%, 42%, 0.1), 0px 1px 2px -1px hsla(207, 90%, 42%, 0.1);
+  --shadow: 0px 1px 3px 0px hsla(207, 90%, 42%, 0.1), 0px 1px 2px -1px hsla(207, 90%, 42%, 0.1);
+  --shadow-md: 0px 4px 6px -1px hsla(207, 90%, 42%, 0.1), 0px 2px 4px -2px hsla(207, 90%, 42%, 0.1);
+  --shadow-lg: 0px 10px 15px -3px hsla(207, 90%, 42%, 0.1), 0px 4px 6px -4px hsla(207, 90%, 42%, 0.1);
+  --shadow-xl: 0px 20px 25px -5px hsla(207, 90%, 42%, 0.1), 0px 8px 10px -6px hsla(207, 90%, 42%, 0.1);
+  --shadow-2xl: 0px 25px 50px -12px hsla(207, 90%, 42%, 0.25);
+  --tracking-normal: 0em;
+  --spacing: 0.25rem;
+}
+
+.dark {
+  --background: hsl(210 11% 8%);
+  --foreground: hsl(0 0% 95%);
+  --card: hsl(210 11% 11%);
+  --card-foreground: hsl(0 0% 90%);
+  --popover: hsl(210 11% 8%);
+  --popover-foreground: hsl(0 0% 95%);
+  --primary: hsl(207 90% 54%);
+  --primary-foreground: hsl(0 0% 100%);
+  --secondary: hsl(142 69% 45%);
+  --secondary-foreground: hsl(0 0% 100%);
+  --muted: hsl(210 11% 15%);
+  --muted-foreground: hsl(215.4 16.3% 65%);
+  --accent: hsl(210 11% 18%);
+  --accent-foreground: hsl(0 0% 95%);
+  --destructive: hsl(4 90% 58%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --success: hsl(142 69% 45%);
+  --success-foreground: hsl(0 0% 100%);
+  --warning: hsl(36 100% 55%);
+  --warning-foreground: hsl(0 0% 100%);
+  --border: hsl(210 11% 20%);
+  --input: hsl(210 11% 18%);
+  --ring: hsl(207 90% 54%);
+  --chart-1: hsl(207 90% 54%);
+  --chart-2: hsl(142 69% 45%);
+  --chart-3: hsl(36 100% 55%);
+  --chart-4: hsl(147.1429 78.5047% 50%);
+  --chart-5: hsl(341.4894 75.2000% 60%);
+  --sidebar: hsl(210 11% 11%);
+  --sidebar-foreground: hsl(0 0% 90%);
+  --sidebar-primary: hsl(207 90% 54%);
+  --sidebar-primary-foreground: hsl(0 0% 100%);
+  --sidebar-accent: hsl(210 11% 18%);
+  --sidebar-accent-foreground: hsl(0 0% 95%);
+  --sidebar-border: hsl(210 11% 20%);
+  --sidebar-ring: hsl(207 90% 54%);
+  --font-sans: "Roboto", sans-serif;
+  --font-serif: Georgia, serif;
+  --font-mono: "Roboto Mono", monospace;
+  --radius: 8px;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+
+  /* Trading specific styles */
+  .chart-container {
+    background: linear-gradient(135deg, hsl(210 11% 15%) 0%, hsl(210 11% 8%) 100%);
+  }
+  
+  .pulse-dot {
+    animation: pulse 2s infinite;
+  }
+  
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+  }
+  
+  .data-row:hover {
+    @apply bg-accent/50;
+  }
+  
+  .status-connected {
+    color: hsl(var(--success));
+  }
+  
+  .status-disconnected {
+    color: hsl(var(--destructive));
+  }
+
+  /* Enhanced typography for trading interface */
+  .font-trading {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /* Price color indicators */
+  .price-positive {
+    color: hsl(var(--success));
+  }
+  
+  .price-negative {
+    color: hsl(var(--destructive));
+  }
+
+  /* Signal badge styles */
+  .signal-buy {
+    background-color: hsl(var(--success));
+    color: hsl(var(--success-foreground));
+  }
+
+  .signal-sell {
+    background-color: hsl(var(--destructive));
+    color: hsl(var(--destructive-foreground));
+  }
+
+  .signal-hold {
+    background-color: hsl(var(--warning));
+    color: hsl(var(--warning-foreground));
+  }
+
+  /* Custom scrollbar for data tables */
+  .trading-scrollbar::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .trading-scrollbar::-webkit-scrollbar-track {
+    background: hsl(var(--muted));
+  }
+
+  .trading-scrollbar::-webkit-scrollbar-thumb {
+    background: hsl(var(--muted-foreground));
+    border-radius: 3px;
+  }
+
+  .trading-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: hsl(var(--primary));
+  }
+}
+
+@layer components {
+  /* Trading card component */
+  .trading-card {
+    @apply bg-card border border-border rounded-lg shadow-sm;
+  }
+
+  /* Status indicator */
+  .status-indicator {
+    @apply inline-flex items-center px-2 py-1 rounded-full text-xs font-medium;
+  }
+
+  .status-indicator.connected {
+    @apply bg-success/10 text-success;
+  }
+
+  .status-indicator.disconnected {
+    @apply bg-destructive/10 text-destructive;
+  }
+
+  /* Market data styling */
+  .market-data {
+    @apply font-mono tabular-nums;
+  }
+
+  /* Technical indicator styling */
+  .tech-indicator {
+    @apply text-sm font-medium;
+  }
+
+  .tech-indicator.bullish {
+    @apply text-success;
+  }
+
+  .tech-indicator.bearish {
+    @apply text-destructive;
+  }
+
+  .tech-indicator.neutral {
+    @apply text-warning;
+  }
+}
+
+@layer utilities {
+  /* Trading specific utilities */
+  .trading-gradient {
+    background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--secondary)) 100%);
+  }
+
+  .chart-gradient {
+    background: linear-gradient(135deg, hsl(210 11% 15%) 0%, hsl(210 11% 8%) 100%);
+  }
+
+  /* Animation utilities */
+  .animate-pulse-slow {
+    animation: pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  .animate-bounce-subtle {
+    animation: bounce 2s infinite;
+  }
+
+  /* Text utilities for financial data */
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+
+  .financial-positive {
+    @apply text-success font-medium;
+  }
+
+  .financial-negative {
+    @apply text-destructive font-medium;
+  }
+
+  .financial-neutral {
+    @apply text-muted-foreground;
+  }
+}
